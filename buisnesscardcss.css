@@ -1,0 +1,29 @@
+.buisness-card{
+   margin:20px;
+   display: flex;
+   justify-content: center;   
+   padding:20px;
+   padding: bottom 20px ;
+   padding-top: 20px;
+   padding-left:1px ;
+   padding-right:1px ;
+   border-radius: 12px;
+   width: 410px;
+   margin:0 auto;
+   /*
+   margin-left: auto;
+   margin-right: auto;*/
+   text-align: center;
+   background: #FFBA00;
+   border-bottom: 8px solid #AE1515;
+}
+.details{
+ border: 0px solid rgb(163, 199, 216); 
+ padding-top: 5px;
+ padding-bottom:5px;
+ padding-right:5px ;
+ justify-content:space-around ;   
+ margin-right: 15px;
+ margin-left:15px ;
+ justify-content: center;
+ font-family:Georgia, 'Times New Roman', Times, serif;
